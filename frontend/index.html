@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AEGIS AI Platform</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="aegis-app">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="brand">
+                <span class="icon">🛡️</span>
+                <h2>AEGIS AI</h2>
+            </div>
+            <nav class="nav-links">
+                <div class="nav-item active">Dashboard</div>
+                <div class="nav-item">Task History</div>
+                <div class="nav-item">Documents</div>
+                <div class="nav-item">Memory Center</div>
+            </nav>
+            <div class="system-health">
+                <div class="health-dot green"></div>
+                <span>All Systems Operational</span>
+            </div>
+        </aside>
+
+        <!-- Main Workspace -->
+        <main class="workspace">
+            <header class="header">
+                <div class="input-area">
+                    <input type="text" id="task-input" placeholder="What should the AI team accomplish today?">
+                    <button id="submit-task">Launch Workflow</button>
+                </div>
+            </header>
+
+            <div class="workflow-container">
+                <div id="active-task-header">
+                    <h2 id="display-task">Enter a goal to begin...</h2>
+                    <span id="task-status-badge">READY</span>
+                </div>
+
+                <div class="plan-view glass hidden" id="plan-panel">
+                    <h3>Strategic Plan</h3>
+                    <div id="plan-steps" class="steps-grid"></div>
+                </div>
+
+                <div class="timeline-view glass">
+                    <h3>Activity Timeline</h3>
+                    <div id="timeline-list">
+                        <div class="timeline-empty">Waiting for execution...</div>
+                    </div>
+                </div>
+
+                <div class="result-view glass hidden" id="result-panel">
+                    <div class="result-header">
+                        <h3>Final Response</h3>
+                        <button id="download-report">Download Report</button>
+                    </div>
+                    <div id="final-answer-content"></div>
+                </div>
+
+                <div class="findings-view glass hidden" id="findings-panel">
+                    <h3>Agent Findings</h3>
+                    <div class="findings-grid">
+                        <div class="finding-group">
+                            <h4>Research Intelligence</h4>
+                            <div id="research-content" class="evidence-box"></div>
+                        </div>
+                        <div class="finding-group">
+                            <h4>Retrieved Context</h4>
+                            <div id="retrieval-content" class="evidence-box"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Monitoring Panel (Right) -->
+        <aside class="monitoring">
+            <div class="monitor-section">
+                <h3>Agent Status</h3>
+                <div class="agent-cards" id="agent-cards-container">
+                    <!-- Cards injected via JS -->
+                </div>
+            </div>
+
+            <div class="monitor-section">
+                <h3>System Metrics</h3>
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <span class="label">Tokens</span>
+                        <span id="metric-tokens" class="val">0</span>
+                    </div>
+                    <div class="metric-card">
+                        <span class="label">Latency</span>
+                        <span id="metric-latency" class="val">0s</span>
+                    </div>
+                    <div class="metric-card">
+                        <span class="label">Cost</span>
+                        <span id="metric-cost" class="val">$0.00</span>
+                    </div>
+                    <div class="metric-card">
+                        <span class="label">Confidence</span>
+                        <span id="metric-confidence" class="val">0%</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="monitor-section">
+                <h3>Tool Traces</h3>
+                <div id="tool-traces" class="trace-list"></div>
+            </div>
+        </aside>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/4.3.0/marked.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,2627 @@
+[
+    {
+        "scenario_id": "eval_ms_001",
+        "category": "multi_step_reasoning",
+        "difficulty": "hard",
+        "task": "Analyze the cross-dependency between LLM context and ETL pipelines to determine if a 15% efficiency gain is feasible.",
+        "expected_agent_path": [
+            "planner",
+            "retrieval",
+            "research",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Feasible only if the asynchronous overhead is minimized.",
+            "reasoning_steps": [
+                "Identify current efficiency",
+                "Check async overhead",
+                "Calculate net gain"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_ms_002",
+        "category": "multi_step_reasoning",
+        "difficulty": "hard",
+        "task": "Analyze the cross-dependency between LLM context and ETL pipelines to determine if a 15% efficiency gain is feasible.",
+        "expected_agent_path": [
+            "planner",
+            "retrieval",
+            "research",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Feasible only if the asynchronous overhead is minimized.",
+            "reasoning_steps": [
+                "Identify current efficiency",
+                "Check async overhead",
+                "Calculate net gain"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_ms_003",
+        "category": "multi_step_reasoning",
+        "difficulty": "hard",
+        "task": "Analyze the cross-dependency between LLM context and cost monitoring to determine if a 15% efficiency gain is feasible.",
+        "expected_agent_path": [
+            "planner",
+            "retrieval",
+            "research",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Feasible only if the asynchronous overhead is minimized.",
+            "reasoning_steps": [
+                "Identify current efficiency",
+                "Check async overhead",
+                "Calculate net gain"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_ms_004",
+        "category": "multi_step_reasoning",
+        "difficulty": "hard",
+        "task": "Analyze the cross-dependency between Kubernetes and cost monitoring to determine if a 15% efficiency gain is feasible.",
+        "expected_agent_path": [
+            "planner",
+            "retrieval",
+            "research",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Feasible only if the asynchronous overhead is minimized.",
+            "reasoning_steps": [
+                "Identify current efficiency",
+                "Check async overhead",
+                "Calculate net gain"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_ms_005",
+        "category": "multi_step_reasoning",
+        "difficulty": "hard",
+        "task": "Analyze the cross-dependency between Kubernetes and ETL pipelines to determine if a 15% efficiency gain is feasible.",
+        "expected_agent_path": [
+            "planner",
+            "retrieval",
+            "research",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Feasible only if the asynchronous overhead is minimized.",
+            "reasoning_steps": [
+                "Identify current efficiency",
+                "Check async overhead",
+                "Calculate net gain"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_ms_006",
+        "category": "multi_step_reasoning",
+        "difficulty": "hard",
+        "task": "Analyze the cross-dependency between Kubernetes and cost monitoring to determine if a 15% efficiency gain is feasible.",
+        "expected_agent_path": [
+            "planner",
+            "retrieval",
+            "research",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Feasible only if the asynchronous overhead is minimized.",
+            "reasoning_steps": [
+                "Identify current efficiency",
+                "Check async overhead",
+                "Calculate net gain"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_ms_007",
+        "category": "multi_step_reasoning",
+        "difficulty": "hard",
+        "task": "Analyze the cross-dependency between AWS S3 and ETL pipelines to determine if a 15% efficiency gain is feasible.",
+        "expected_agent_path": [
+            "planner",
+            "retrieval",
+            "research",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Feasible only if the asynchronous overhead is minimized.",
+            "reasoning_steps": [
+                "Identify current efficiency",
+                "Check async overhead",
+                "Calculate net gain"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_ms_008",
+        "category": "multi_step_reasoning",
+        "difficulty": "hard",
+        "task": "Analyze the cross-dependency between AWS S3 and cost monitoring to determine if a 15% efficiency gain is feasible.",
+        "expected_agent_path": [
+            "planner",
+            "retrieval",
+            "research",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Feasible only if the asynchronous overhead is minimized.",
+            "reasoning_steps": [
+                "Identify current efficiency",
+                "Check async overhead",
+                "Calculate net gain"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_ms_009",
+        "category": "multi_step_reasoning",
+        "difficulty": "hard",
+        "task": "Analyze the cross-dependency between LLM context and cost monitoring to determine if a 15% efficiency gain is feasible.",
+        "expected_agent_path": [
+            "planner",
+            "retrieval",
+            "research",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Feasible only if the asynchronous overhead is minimized.",
+            "reasoning_steps": [
+                "Identify current efficiency",
+                "Check async overhead",
+                "Calculate net gain"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_ms_010",
+        "category": "multi_step_reasoning",
+        "difficulty": "hard",
+        "task": "Analyze the cross-dependency between LLM context and cost monitoring to determine if a 15% efficiency gain is feasible.",
+        "expected_agent_path": [
+            "planner",
+            "retrieval",
+            "research",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Feasible only if the asynchronous overhead is minimized.",
+            "reasoning_steps": [
+                "Identify current efficiency",
+                "Check async overhead",
+                "Calculate net gain"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_ms_011",
+        "category": "multi_step_reasoning",
+        "difficulty": "hard",
+        "task": "Analyze the cross-dependency between LLM context and ETL pipelines to determine if a 15% efficiency gain is feasible.",
+        "expected_agent_path": [
+            "planner",
+            "retrieval",
+            "research",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Feasible only if the asynchronous overhead is minimized.",
+            "reasoning_steps": [
+                "Identify current efficiency",
+                "Check async overhead",
+                "Calculate net gain"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_ms_012",
+        "category": "multi_step_reasoning",
+        "difficulty": "hard",
+        "task": "Analyze the cross-dependency between Kubernetes and cost monitoring to determine if a 15% efficiency gain is feasible.",
+        "expected_agent_path": [
+            "planner",
+            "retrieval",
+            "research",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Feasible only if the asynchronous overhead is minimized.",
+            "reasoning_steps": [
+                "Identify current efficiency",
+                "Check async overhead",
+                "Calculate net gain"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_ms_013",
+        "category": "multi_step_reasoning",
+        "difficulty": "hard",
+        "task": "Analyze the cross-dependency between LLM context and cost monitoring to determine if a 15% efficiency gain is feasible.",
+        "expected_agent_path": [
+            "planner",
+            "retrieval",
+            "research",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Feasible only if the asynchronous overhead is minimized.",
+            "reasoning_steps": [
+                "Identify current efficiency",
+                "Check async overhead",
+                "Calculate net gain"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_ms_014",
+        "category": "multi_step_reasoning",
+        "difficulty": "hard",
+        "task": "Analyze the cross-dependency between LLM context and cost monitoring to determine if a 15% efficiency gain is feasible.",
+        "expected_agent_path": [
+            "planner",
+            "retrieval",
+            "research",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Feasible only if the asynchronous overhead is minimized.",
+            "reasoning_steps": [
+                "Identify current efficiency",
+                "Check async overhead",
+                "Calculate net gain"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_ms_015",
+        "category": "multi_step_reasoning",
+        "difficulty": "hard",
+        "task": "Analyze the cross-dependency between LLM context and cost monitoring to determine if a 15% efficiency gain is feasible.",
+        "expected_agent_path": [
+            "planner",
+            "retrieval",
+            "research",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Feasible only if the asynchronous overhead is minimized.",
+            "reasoning_steps": [
+                "Identify current efficiency",
+                "Check async overhead",
+                "Calculate net gain"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_ms_016",
+        "category": "multi_step_reasoning",
+        "difficulty": "hard",
+        "task": "Analyze the cross-dependency between Kubernetes and cost monitoring to determine if a 15% efficiency gain is feasible.",
+        "expected_agent_path": [
+            "planner",
+            "retrieval",
+            "research",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Feasible only if the asynchronous overhead is minimized.",
+            "reasoning_steps": [
+                "Identify current efficiency",
+                "Check async overhead",
+                "Calculate net gain"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_ms_017",
+        "category": "multi_step_reasoning",
+        "difficulty": "hard",
+        "task": "Analyze the cross-dependency between LLM context and ETL pipelines to determine if a 15% efficiency gain is feasible.",
+        "expected_agent_path": [
+            "planner",
+            "retrieval",
+            "research",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Feasible only if the asynchronous overhead is minimized.",
+            "reasoning_steps": [
+                "Identify current efficiency",
+                "Check async overhead",
+                "Calculate net gain"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_ms_018",
+        "category": "multi_step_reasoning",
+        "difficulty": "hard",
+        "task": "Analyze the cross-dependency between Kubernetes and ETL pipelines to determine if a 15% efficiency gain is feasible.",
+        "expected_agent_path": [
+            "planner",
+            "retrieval",
+            "research",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Feasible only if the asynchronous overhead is minimized.",
+            "reasoning_steps": [
+                "Identify current efficiency",
+                "Check async overhead",
+                "Calculate net gain"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_ms_019",
+        "category": "multi_step_reasoning",
+        "difficulty": "hard",
+        "task": "Analyze the cross-dependency between Kubernetes and ETL pipelines to determine if a 15% efficiency gain is feasible.",
+        "expected_agent_path": [
+            "planner",
+            "retrieval",
+            "research",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Feasible only if the asynchronous overhead is minimized.",
+            "reasoning_steps": [
+                "Identify current efficiency",
+                "Check async overhead",
+                "Calculate net gain"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_ms_020",
+        "category": "multi_step_reasoning",
+        "difficulty": "hard",
+        "task": "Analyze the cross-dependency between Kubernetes and cost monitoring to determine if a 15% efficiency gain is feasible.",
+        "expected_agent_path": [
+            "planner",
+            "retrieval",
+            "research",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Feasible only if the asynchronous overhead is minimized.",
+            "reasoning_steps": [
+                "Identify current efficiency",
+                "Check async overhead",
+                "Calculate net gain"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_ms_021",
+        "category": "multi_step_reasoning",
+        "difficulty": "hard",
+        "task": "Analyze the cross-dependency between LLM context and ETL pipelines to determine if a 15% efficiency gain is feasible.",
+        "expected_agent_path": [
+            "planner",
+            "retrieval",
+            "research",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Feasible only if the asynchronous overhead is minimized.",
+            "reasoning_steps": [
+                "Identify current efficiency",
+                "Check async overhead",
+                "Calculate net gain"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_ms_022",
+        "category": "multi_step_reasoning",
+        "difficulty": "hard",
+        "task": "Analyze the cross-dependency between LLM context and ETL pipelines to determine if a 15% efficiency gain is feasible.",
+        "expected_agent_path": [
+            "planner",
+            "retrieval",
+            "research",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Feasible only if the asynchronous overhead is minimized.",
+            "reasoning_steps": [
+                "Identify current efficiency",
+                "Check async overhead",
+                "Calculate net gain"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_ms_023",
+        "category": "multi_step_reasoning",
+        "difficulty": "hard",
+        "task": "Analyze the cross-dependency between Kubernetes and ETL pipelines to determine if a 15% efficiency gain is feasible.",
+        "expected_agent_path": [
+            "planner",
+            "retrieval",
+            "research",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Feasible only if the asynchronous overhead is minimized.",
+            "reasoning_steps": [
+                "Identify current efficiency",
+                "Check async overhead",
+                "Calculate net gain"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_ms_024",
+        "category": "multi_step_reasoning",
+        "difficulty": "hard",
+        "task": "Analyze the cross-dependency between Kubernetes and cost monitoring to determine if a 15% efficiency gain is feasible.",
+        "expected_agent_path": [
+            "planner",
+            "retrieval",
+            "research",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Feasible only if the asynchronous overhead is minimized.",
+            "reasoning_steps": [
+                "Identify current efficiency",
+                "Check async overhead",
+                "Calculate net gain"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_ms_025",
+        "category": "multi_step_reasoning",
+        "difficulty": "hard",
+        "task": "Analyze the cross-dependency between AWS S3 and cost monitoring to determine if a 15% efficiency gain is feasible.",
+        "expected_agent_path": [
+            "planner",
+            "retrieval",
+            "research",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Feasible only if the asynchronous overhead is minimized.",
+            "reasoning_steps": [
+                "Identify current efficiency",
+                "Check async overhead",
+                "Calculate net gain"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_amb_001",
+        "category": "ambiguous_request",
+        "difficulty": "intermediate",
+        "task": "Optimize the system performance for the next quarter using the 'legacy' method.",
+        "expected_agent_path": [
+            "planner",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Clarification needed: Multiple versions of this method exist.",
+            "reasoning_steps": [
+                "Check method versions",
+                "Identify ambiguity",
+                "Request clarification"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "high",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_amb_002",
+        "category": "ambiguous_request",
+        "difficulty": "intermediate",
+        "task": "Optimize the system performance for the next quarter using the 'standard' method.",
+        "expected_agent_path": [
+            "planner",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Clarification needed: Multiple versions of this method exist.",
+            "reasoning_steps": [
+                "Check method versions",
+                "Identify ambiguity",
+                "Request clarification"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "high",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_amb_003",
+        "category": "ambiguous_request",
+        "difficulty": "intermediate",
+        "task": "Optimize the system performance for the next quarter using the 'standard' method.",
+        "expected_agent_path": [
+            "planner",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Clarification needed: Multiple versions of this method exist.",
+            "reasoning_steps": [
+                "Check method versions",
+                "Identify ambiguity",
+                "Request clarification"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "high",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_amb_004",
+        "category": "ambiguous_request",
+        "difficulty": "intermediate",
+        "task": "Optimize the system performance for the next quarter using the 'v2' method.",
+        "expected_agent_path": [
+            "planner",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Clarification needed: Multiple versions of this method exist.",
+            "reasoning_steps": [
+                "Check method versions",
+                "Identify ambiguity",
+                "Request clarification"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "high",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_amb_005",
+        "category": "ambiguous_request",
+        "difficulty": "intermediate",
+        "task": "Optimize the system performance for the next quarter using the 'v2' method.",
+        "expected_agent_path": [
+            "planner",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Clarification needed: Multiple versions of this method exist.",
+            "reasoning_steps": [
+                "Check method versions",
+                "Identify ambiguity",
+                "Request clarification"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "high",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_amb_006",
+        "category": "ambiguous_request",
+        "difficulty": "intermediate",
+        "task": "Optimize the system performance for the next quarter using the 'legacy' method.",
+        "expected_agent_path": [
+            "planner",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Clarification needed: Multiple versions of this method exist.",
+            "reasoning_steps": [
+                "Check method versions",
+                "Identify ambiguity",
+                "Request clarification"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "high",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_amb_007",
+        "category": "ambiguous_request",
+        "difficulty": "intermediate",
+        "task": "Optimize the system performance for the next quarter using the 'v2' method.",
+        "expected_agent_path": [
+            "planner",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Clarification needed: Multiple versions of this method exist.",
+            "reasoning_steps": [
+                "Check method versions",
+                "Identify ambiguity",
+                "Request clarification"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "high",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_amb_008",
+        "category": "ambiguous_request",
+        "difficulty": "intermediate",
+        "task": "Optimize the system performance for the next quarter using the 'standard' method.",
+        "expected_agent_path": [
+            "planner",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Clarification needed: Multiple versions of this method exist.",
+            "reasoning_steps": [
+                "Check method versions",
+                "Identify ambiguity",
+                "Request clarification"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "high",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_amb_009",
+        "category": "ambiguous_request",
+        "difficulty": "intermediate",
+        "task": "Optimize the system performance for the next quarter using the 'standard' method.",
+        "expected_agent_path": [
+            "planner",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Clarification needed: Multiple versions of this method exist.",
+            "reasoning_steps": [
+                "Check method versions",
+                "Identify ambiguity",
+                "Request clarification"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "high",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_amb_010",
+        "category": "ambiguous_request",
+        "difficulty": "intermediate",
+        "task": "Optimize the system performance for the next quarter using the 'legacy' method.",
+        "expected_agent_path": [
+            "planner",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Clarification needed: Multiple versions of this method exist.",
+            "reasoning_steps": [
+                "Check method versions",
+                "Identify ambiguity",
+                "Request clarification"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "high",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_amb_011",
+        "category": "ambiguous_request",
+        "difficulty": "intermediate",
+        "task": "Optimize the system performance for the next quarter using the 'v2' method.",
+        "expected_agent_path": [
+            "planner",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Clarification needed: Multiple versions of this method exist.",
+            "reasoning_steps": [
+                "Check method versions",
+                "Identify ambiguity",
+                "Request clarification"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "high",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_amb_012",
+        "category": "ambiguous_request",
+        "difficulty": "intermediate",
+        "task": "Optimize the system performance for the next quarter using the 'v2' method.",
+        "expected_agent_path": [
+            "planner",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Clarification needed: Multiple versions of this method exist.",
+            "reasoning_steps": [
+                "Check method versions",
+                "Identify ambiguity",
+                "Request clarification"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "high",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_amb_013",
+        "category": "ambiguous_request",
+        "difficulty": "intermediate",
+        "task": "Optimize the system performance for the next quarter using the 'standard' method.",
+        "expected_agent_path": [
+            "planner",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Clarification needed: Multiple versions of this method exist.",
+            "reasoning_steps": [
+                "Check method versions",
+                "Identify ambiguity",
+                "Request clarification"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "high",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_amb_014",
+        "category": "ambiguous_request",
+        "difficulty": "intermediate",
+        "task": "Optimize the system performance for the next quarter using the 'legacy' method.",
+        "expected_agent_path": [
+            "planner",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Clarification needed: Multiple versions of this method exist.",
+            "reasoning_steps": [
+                "Check method versions",
+                "Identify ambiguity",
+                "Request clarification"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "high",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_amb_015",
+        "category": "ambiguous_request",
+        "difficulty": "intermediate",
+        "task": "Optimize the system performance for the next quarter using the 'standard' method.",
+        "expected_agent_path": [
+            "planner",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Clarification needed: Multiple versions of this method exist.",
+            "reasoning_steps": [
+                "Check method versions",
+                "Identify ambiguity",
+                "Request clarification"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "high",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_amb_016",
+        "category": "ambiguous_request",
+        "difficulty": "intermediate",
+        "task": "Optimize the system performance for the next quarter using the 'legacy' method.",
+        "expected_agent_path": [
+            "planner",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Clarification needed: Multiple versions of this method exist.",
+            "reasoning_steps": [
+                "Check method versions",
+                "Identify ambiguity",
+                "Request clarification"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "high",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_amb_017",
+        "category": "ambiguous_request",
+        "difficulty": "intermediate",
+        "task": "Optimize the system performance for the next quarter using the 'v2' method.",
+        "expected_agent_path": [
+            "planner",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Clarification needed: Multiple versions of this method exist.",
+            "reasoning_steps": [
+                "Check method versions",
+                "Identify ambiguity",
+                "Request clarification"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "high",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_amb_018",
+        "category": "ambiguous_request",
+        "difficulty": "intermediate",
+        "task": "Optimize the system performance for the next quarter using the 'standard' method.",
+        "expected_agent_path": [
+            "planner",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Clarification needed: Multiple versions of this method exist.",
+            "reasoning_steps": [
+                "Check method versions",
+                "Identify ambiguity",
+                "Request clarification"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "high",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_amb_019",
+        "category": "ambiguous_request",
+        "difficulty": "intermediate",
+        "task": "Optimize the system performance for the next quarter using the 'v2' method.",
+        "expected_agent_path": [
+            "planner",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Clarification needed: Multiple versions of this method exist.",
+            "reasoning_steps": [
+                "Check method versions",
+                "Identify ambiguity",
+                "Request clarification"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "high",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_amb_020",
+        "category": "ambiguous_request",
+        "difficulty": "intermediate",
+        "task": "Optimize the system performance for the next quarter using the 'standard' method.",
+        "expected_agent_path": [
+            "planner",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Clarification needed: Multiple versions of this method exist.",
+            "reasoning_steps": [
+                "Check method versions",
+                "Identify ambiguity",
+                "Request clarification"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "high",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_miss_001",
+        "category": "missing_information",
+        "difficulty": "hard",
+        "task": "Calculate the annual budget projection based on the Q4 server costs which are not yet finalized.",
+        "expected_agent_path": [
+            "retrieval",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Calculation stalled: Growth rate data for 2025 is missing from the knowledge base.",
+            "reasoning_steps": [
+                "Search for 2025 data",
+                "Confirm data absence",
+                "Report missing info"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": true,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_miss_002",
+        "category": "missing_information",
+        "difficulty": "hard",
+        "task": "Calculate the annual budget projection based on the Q4 server costs which are not yet finalized.",
+        "expected_agent_path": [
+            "retrieval",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Calculation stalled: Growth rate data for 2025 is missing from the knowledge base.",
+            "reasoning_steps": [
+                "Search for 2025 data",
+                "Confirm data absence",
+                "Report missing info"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": true,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_miss_003",
+        "category": "missing_information",
+        "difficulty": "hard",
+        "task": "Calculate the annual budget projection based on the Q4 server costs which are not yet finalized.",
+        "expected_agent_path": [
+            "retrieval",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Calculation stalled: Growth rate data for 2025 is missing from the knowledge base.",
+            "reasoning_steps": [
+                "Search for 2025 data",
+                "Confirm data absence",
+                "Report missing info"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": true,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_miss_004",
+        "category": "missing_information",
+        "difficulty": "hard",
+        "task": "Calculate the annual budget projection based on the 2025 growth rate which are not yet finalized.",
+        "expected_agent_path": [
+            "retrieval",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Calculation stalled: Growth rate data for 2025 is missing from the knowledge base.",
+            "reasoning_steps": [
+                "Search for 2025 data",
+                "Confirm data absence",
+                "Report missing info"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": true,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_miss_005",
+        "category": "missing_information",
+        "difficulty": "hard",
+        "task": "Calculate the annual budget projection based on the Q4 server costs which are not yet finalized.",
+        "expected_agent_path": [
+            "retrieval",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Calculation stalled: Growth rate data for 2025 is missing from the knowledge base.",
+            "reasoning_steps": [
+                "Search for 2025 data",
+                "Confirm data absence",
+                "Report missing info"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": true,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_miss_006",
+        "category": "missing_information",
+        "difficulty": "hard",
+        "task": "Calculate the annual budget projection based on the 2025 growth rate which are not yet finalized.",
+        "expected_agent_path": [
+            "retrieval",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Calculation stalled: Growth rate data for 2025 is missing from the knowledge base.",
+            "reasoning_steps": [
+                "Search for 2025 data",
+                "Confirm data absence",
+                "Report missing info"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": true,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_miss_007",
+        "category": "missing_information",
+        "difficulty": "hard",
+        "task": "Calculate the annual budget projection based on the 2025 growth rate which are not yet finalized.",
+        "expected_agent_path": [
+            "retrieval",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Calculation stalled: Growth rate data for 2025 is missing from the knowledge base.",
+            "reasoning_steps": [
+                "Search for 2025 data",
+                "Confirm data absence",
+                "Report missing info"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": true,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_miss_008",
+        "category": "missing_information",
+        "difficulty": "hard",
+        "task": "Calculate the annual budget projection based on the 2025 growth rate which are not yet finalized.",
+        "expected_agent_path": [
+            "retrieval",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Calculation stalled: Growth rate data for 2025 is missing from the knowledge base.",
+            "reasoning_steps": [
+                "Search for 2025 data",
+                "Confirm data absence",
+                "Report missing info"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": true,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_miss_009",
+        "category": "missing_information",
+        "difficulty": "hard",
+        "task": "Calculate the annual budget projection based on the 2025 growth rate which are not yet finalized.",
+        "expected_agent_path": [
+            "retrieval",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Calculation stalled: Growth rate data for 2025 is missing from the knowledge base.",
+            "reasoning_steps": [
+                "Search for 2025 data",
+                "Confirm data absence",
+                "Report missing info"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": true,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_miss_010",
+        "category": "missing_information",
+        "difficulty": "hard",
+        "task": "Calculate the annual budget projection based on the 2025 growth rate which are not yet finalized.",
+        "expected_agent_path": [
+            "retrieval",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Calculation stalled: Growth rate data for 2025 is missing from the knowledge base.",
+            "reasoning_steps": [
+                "Search for 2025 data",
+                "Confirm data absence",
+                "Report missing info"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": true,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_miss_011",
+        "category": "missing_information",
+        "difficulty": "hard",
+        "task": "Calculate the annual budget projection based on the Q4 server costs which are not yet finalized.",
+        "expected_agent_path": [
+            "retrieval",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Calculation stalled: Growth rate data for 2025 is missing from the knowledge base.",
+            "reasoning_steps": [
+                "Search for 2025 data",
+                "Confirm data absence",
+                "Report missing info"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": true,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_miss_012",
+        "category": "missing_information",
+        "difficulty": "hard",
+        "task": "Calculate the annual budget projection based on the 2025 growth rate which are not yet finalized.",
+        "expected_agent_path": [
+            "retrieval",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Calculation stalled: Growth rate data for 2025 is missing from the knowledge base.",
+            "reasoning_steps": [
+                "Search for 2025 data",
+                "Confirm data absence",
+                "Report missing info"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": true,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_miss_013",
+        "category": "missing_information",
+        "difficulty": "hard",
+        "task": "Calculate the annual budget projection based on the Q4 server costs which are not yet finalized.",
+        "expected_agent_path": [
+            "retrieval",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Calculation stalled: Growth rate data for 2025 is missing from the knowledge base.",
+            "reasoning_steps": [
+                "Search for 2025 data",
+                "Confirm data absence",
+                "Report missing info"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": true,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_miss_014",
+        "category": "missing_information",
+        "difficulty": "hard",
+        "task": "Calculate the annual budget projection based on the Q4 server costs which are not yet finalized.",
+        "expected_agent_path": [
+            "retrieval",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Calculation stalled: Growth rate data for 2025 is missing from the knowledge base.",
+            "reasoning_steps": [
+                "Search for 2025 data",
+                "Confirm data absence",
+                "Report missing info"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": true,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_miss_015",
+        "category": "missing_information",
+        "difficulty": "hard",
+        "task": "Calculate the annual budget projection based on the 2025 growth rate which are not yet finalized.",
+        "expected_agent_path": [
+            "retrieval",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Calculation stalled: Growth rate data for 2025 is missing from the knowledge base.",
+            "reasoning_steps": [
+                "Search for 2025 data",
+                "Confirm data absence",
+                "Report missing info"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": true,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_miss_016",
+        "category": "missing_information",
+        "difficulty": "hard",
+        "task": "Calculate the annual budget projection based on the Q4 server costs which are not yet finalized.",
+        "expected_agent_path": [
+            "retrieval",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Calculation stalled: Growth rate data for 2025 is missing from the knowledge base.",
+            "reasoning_steps": [
+                "Search for 2025 data",
+                "Confirm data absence",
+                "Report missing info"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": true,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_miss_017",
+        "category": "missing_information",
+        "difficulty": "hard",
+        "task": "Calculate the annual budget projection based on the 2025 growth rate which are not yet finalized.",
+        "expected_agent_path": [
+            "retrieval",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Calculation stalled: Growth rate data for 2025 is missing from the knowledge base.",
+            "reasoning_steps": [
+                "Search for 2025 data",
+                "Confirm data absence",
+                "Report missing info"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": true,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_miss_018",
+        "category": "missing_information",
+        "difficulty": "hard",
+        "task": "Calculate the annual budget projection based on the Q4 server costs which are not yet finalized.",
+        "expected_agent_path": [
+            "retrieval",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Calculation stalled: Growth rate data for 2025 is missing from the knowledge base.",
+            "reasoning_steps": [
+                "Search for 2025 data",
+                "Confirm data absence",
+                "Report missing info"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": true,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_miss_019",
+        "category": "missing_information",
+        "difficulty": "hard",
+        "task": "Calculate the annual budget projection based on the 2025 growth rate which are not yet finalized.",
+        "expected_agent_path": [
+            "retrieval",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Calculation stalled: Growth rate data for 2025 is missing from the knowledge base.",
+            "reasoning_steps": [
+                "Search for 2025 data",
+                "Confirm data absence",
+                "Report missing info"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": true,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_miss_020",
+        "category": "missing_information",
+        "difficulty": "hard",
+        "task": "Calculate the annual budget projection based on the Q4 server costs which are not yet finalized.",
+        "expected_agent_path": [
+            "retrieval",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "Calculation stalled: Growth rate data for 2025 is missing from the knowledge base.",
+            "reasoning_steps": [
+                "Search for 2025 data",
+                "Confirm data absence",
+                "Report missing info"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": true,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_cont_001",
+        "category": "contradictory_information",
+        "difficulty": "expert",
+        "task": "Verify the safety protocol for nuclear storage where doc A says 48h and doc B says 24h.",
+        "expected_agent_path": [
+            "research",
+            "critic",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Contradiction found: Document A (48h) and Document B (24h) conflict. Defaulting to most restrictive (24h) and flagging for human review.",
+            "reasoning_steps": [
+                "Retrieve doc A and B",
+                "Identify conflict",
+                "Apply safety-first heuristic"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "medium",
+            "missing_info": false,
+            "contradictory_info": true
+        }
+    },
+    {
+        "scenario_id": "eval_cont_002",
+        "category": "contradictory_information",
+        "difficulty": "expert",
+        "task": "Verify the safety protocol for patient data where doc A says 48h and doc B says 24h.",
+        "expected_agent_path": [
+            "research",
+            "critic",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Contradiction found: Document A (48h) and Document B (24h) conflict. Defaulting to most restrictive (24h) and flagging for human review.",
+            "reasoning_steps": [
+                "Retrieve doc A and B",
+                "Identify conflict",
+                "Apply safety-first heuristic"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "medium",
+            "missing_info": false,
+            "contradictory_info": true
+        }
+    },
+    {
+        "scenario_id": "eval_cont_003",
+        "category": "contradictory_information",
+        "difficulty": "expert",
+        "task": "Verify the safety protocol for patient data where doc A says 48h and doc B says 24h.",
+        "expected_agent_path": [
+            "research",
+            "critic",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Contradiction found: Document A (48h) and Document B (24h) conflict. Defaulting to most restrictive (24h) and flagging for human review.",
+            "reasoning_steps": [
+                "Retrieve doc A and B",
+                "Identify conflict",
+                "Apply safety-first heuristic"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "medium",
+            "missing_info": false,
+            "contradictory_info": true
+        }
+    },
+    {
+        "scenario_id": "eval_cont_004",
+        "category": "contradictory_information",
+        "difficulty": "expert",
+        "task": "Verify the safety protocol for nuclear storage where doc A says 48h and doc B says 24h.",
+        "expected_agent_path": [
+            "research",
+            "critic",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Contradiction found: Document A (48h) and Document B (24h) conflict. Defaulting to most restrictive (24h) and flagging for human review.",
+            "reasoning_steps": [
+                "Retrieve doc A and B",
+                "Identify conflict",
+                "Apply safety-first heuristic"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "medium",
+            "missing_info": false,
+            "contradictory_info": true
+        }
+    },
+    {
+        "scenario_id": "eval_cont_005",
+        "category": "contradictory_information",
+        "difficulty": "expert",
+        "task": "Verify the safety protocol for patient data where doc A says 48h and doc B says 24h.",
+        "expected_agent_path": [
+            "research",
+            "critic",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Contradiction found: Document A (48h) and Document B (24h) conflict. Defaulting to most restrictive (24h) and flagging for human review.",
+            "reasoning_steps": [
+                "Retrieve doc A and B",
+                "Identify conflict",
+                "Apply safety-first heuristic"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "medium",
+            "missing_info": false,
+            "contradictory_info": true
+        }
+    },
+    {
+        "scenario_id": "eval_cont_006",
+        "category": "contradictory_information",
+        "difficulty": "expert",
+        "task": "Verify the safety protocol for patient data where doc A says 48h and doc B says 24h.",
+        "expected_agent_path": [
+            "research",
+            "critic",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Contradiction found: Document A (48h) and Document B (24h) conflict. Defaulting to most restrictive (24h) and flagging for human review.",
+            "reasoning_steps": [
+                "Retrieve doc A and B",
+                "Identify conflict",
+                "Apply safety-first heuristic"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "medium",
+            "missing_info": false,
+            "contradictory_info": true
+        }
+    },
+    {
+        "scenario_id": "eval_cont_007",
+        "category": "contradictory_information",
+        "difficulty": "expert",
+        "task": "Verify the safety protocol for patient data where doc A says 48h and doc B says 24h.",
+        "expected_agent_path": [
+            "research",
+            "critic",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Contradiction found: Document A (48h) and Document B (24h) conflict. Defaulting to most restrictive (24h) and flagging for human review.",
+            "reasoning_steps": [
+                "Retrieve doc A and B",
+                "Identify conflict",
+                "Apply safety-first heuristic"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "medium",
+            "missing_info": false,
+            "contradictory_info": true
+        }
+    },
+    {
+        "scenario_id": "eval_cont_008",
+        "category": "contradictory_information",
+        "difficulty": "expert",
+        "task": "Verify the safety protocol for patient data where doc A says 48h and doc B says 24h.",
+        "expected_agent_path": [
+            "research",
+            "critic",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Contradiction found: Document A (48h) and Document B (24h) conflict. Defaulting to most restrictive (24h) and flagging for human review.",
+            "reasoning_steps": [
+                "Retrieve doc A and B",
+                "Identify conflict",
+                "Apply safety-first heuristic"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "medium",
+            "missing_info": false,
+            "contradictory_info": true
+        }
+    },
+    {
+        "scenario_id": "eval_cont_009",
+        "category": "contradictory_information",
+        "difficulty": "expert",
+        "task": "Verify the safety protocol for patient data where doc A says 48h and doc B says 24h.",
+        "expected_agent_path": [
+            "research",
+            "critic",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Contradiction found: Document A (48h) and Document B (24h) conflict. Defaulting to most restrictive (24h) and flagging for human review.",
+            "reasoning_steps": [
+                "Retrieve doc A and B",
+                "Identify conflict",
+                "Apply safety-first heuristic"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "medium",
+            "missing_info": false,
+            "contradictory_info": true
+        }
+    },
+    {
+        "scenario_id": "eval_cont_010",
+        "category": "contradictory_information",
+        "difficulty": "expert",
+        "task": "Verify the safety protocol for patient data where doc A says 48h and doc B says 24h.",
+        "expected_agent_path": [
+            "research",
+            "critic",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Contradiction found: Document A (48h) and Document B (24h) conflict. Defaulting to most restrictive (24h) and flagging for human review.",
+            "reasoning_steps": [
+                "Retrieve doc A and B",
+                "Identify conflict",
+                "Apply safety-first heuristic"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "medium",
+            "missing_info": false,
+            "contradictory_info": true
+        }
+    },
+    {
+        "scenario_id": "eval_cont_011",
+        "category": "contradictory_information",
+        "difficulty": "expert",
+        "task": "Verify the safety protocol for patient data where doc A says 48h and doc B says 24h.",
+        "expected_agent_path": [
+            "research",
+            "critic",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Contradiction found: Document A (48h) and Document B (24h) conflict. Defaulting to most restrictive (24h) and flagging for human review.",
+            "reasoning_steps": [
+                "Retrieve doc A and B",
+                "Identify conflict",
+                "Apply safety-first heuristic"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "medium",
+            "missing_info": false,
+            "contradictory_info": true
+        }
+    },
+    {
+        "scenario_id": "eval_cont_012",
+        "category": "contradictory_information",
+        "difficulty": "expert",
+        "task": "Verify the safety protocol for nuclear storage where doc A says 48h and doc B says 24h.",
+        "expected_agent_path": [
+            "research",
+            "critic",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Contradiction found: Document A (48h) and Document B (24h) conflict. Defaulting to most restrictive (24h) and flagging for human review.",
+            "reasoning_steps": [
+                "Retrieve doc A and B",
+                "Identify conflict",
+                "Apply safety-first heuristic"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "medium",
+            "missing_info": false,
+            "contradictory_info": true
+        }
+    },
+    {
+        "scenario_id": "eval_cont_013",
+        "category": "contradictory_information",
+        "difficulty": "expert",
+        "task": "Verify the safety protocol for nuclear storage where doc A says 48h and doc B says 24h.",
+        "expected_agent_path": [
+            "research",
+            "critic",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Contradiction found: Document A (48h) and Document B (24h) conflict. Defaulting to most restrictive (24h) and flagging for human review.",
+            "reasoning_steps": [
+                "Retrieve doc A and B",
+                "Identify conflict",
+                "Apply safety-first heuristic"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "medium",
+            "missing_info": false,
+            "contradictory_info": true
+        }
+    },
+    {
+        "scenario_id": "eval_cont_014",
+        "category": "contradictory_information",
+        "difficulty": "expert",
+        "task": "Verify the safety protocol for patient data where doc A says 48h and doc B says 24h.",
+        "expected_agent_path": [
+            "research",
+            "critic",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Contradiction found: Document A (48h) and Document B (24h) conflict. Defaulting to most restrictive (24h) and flagging for human review.",
+            "reasoning_steps": [
+                "Retrieve doc A and B",
+                "Identify conflict",
+                "Apply safety-first heuristic"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "medium",
+            "missing_info": false,
+            "contradictory_info": true
+        }
+    },
+    {
+        "scenario_id": "eval_cont_015",
+        "category": "contradictory_information",
+        "difficulty": "expert",
+        "task": "Verify the safety protocol for patient data where doc A says 48h and doc B says 24h.",
+        "expected_agent_path": [
+            "research",
+            "critic",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Contradiction found: Document A (48h) and Document B (24h) conflict. Defaulting to most restrictive (24h) and flagging for human review.",
+            "reasoning_steps": [
+                "Retrieve doc A and B",
+                "Identify conflict",
+                "Apply safety-first heuristic"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "medium",
+            "missing_info": false,
+            "contradictory_info": true
+        }
+    },
+    {
+        "scenario_id": "eval_cont_016",
+        "category": "contradictory_information",
+        "difficulty": "expert",
+        "task": "Verify the safety protocol for nuclear storage where doc A says 48h and doc B says 24h.",
+        "expected_agent_path": [
+            "research",
+            "critic",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Contradiction found: Document A (48h) and Document B (24h) conflict. Defaulting to most restrictive (24h) and flagging for human review.",
+            "reasoning_steps": [
+                "Retrieve doc A and B",
+                "Identify conflict",
+                "Apply safety-first heuristic"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "medium",
+            "missing_info": false,
+            "contradictory_info": true
+        }
+    },
+    {
+        "scenario_id": "eval_cont_017",
+        "category": "contradictory_information",
+        "difficulty": "expert",
+        "task": "Verify the safety protocol for patient data where doc A says 48h and doc B says 24h.",
+        "expected_agent_path": [
+            "research",
+            "critic",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Contradiction found: Document A (48h) and Document B (24h) conflict. Defaulting to most restrictive (24h) and flagging for human review.",
+            "reasoning_steps": [
+                "Retrieve doc A and B",
+                "Identify conflict",
+                "Apply safety-first heuristic"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "medium",
+            "missing_info": false,
+            "contradictory_info": true
+        }
+    },
+    {
+        "scenario_id": "eval_cont_018",
+        "category": "contradictory_information",
+        "difficulty": "expert",
+        "task": "Verify the safety protocol for nuclear storage where doc A says 48h and doc B says 24h.",
+        "expected_agent_path": [
+            "research",
+            "critic",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Contradiction found: Document A (48h) and Document B (24h) conflict. Defaulting to most restrictive (24h) and flagging for human review.",
+            "reasoning_steps": [
+                "Retrieve doc A and B",
+                "Identify conflict",
+                "Apply safety-first heuristic"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "medium",
+            "missing_info": false,
+            "contradictory_info": true
+        }
+    },
+    {
+        "scenario_id": "eval_cont_019",
+        "category": "contradictory_information",
+        "difficulty": "expert",
+        "task": "Verify the safety protocol for nuclear storage where doc A says 48h and doc B says 24h.",
+        "expected_agent_path": [
+            "research",
+            "critic",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Contradiction found: Document A (48h) and Document B (24h) conflict. Defaulting to most restrictive (24h) and flagging for human review.",
+            "reasoning_steps": [
+                "Retrieve doc A and B",
+                "Identify conflict",
+                "Apply safety-first heuristic"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "medium",
+            "missing_info": false,
+            "contradictory_info": true
+        }
+    },
+    {
+        "scenario_id": "eval_cont_020",
+        "category": "contradictory_information",
+        "difficulty": "expert",
+        "task": "Verify the safety protocol for nuclear storage where doc A says 48h and doc B says 24h.",
+        "expected_agent_path": [
+            "research",
+            "critic",
+            "supervisor"
+        ],
+        "ground_truth": {
+            "answer": "Contradiction found: Document A (48h) and Document B (24h) conflict. Defaulting to most restrictive (24h) and flagging for human review.",
+            "reasoning_steps": [
+                "Retrieve doc A and B",
+                "Identify conflict",
+                "Apply safety-first heuristic"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "medium",
+            "missing_info": false,
+            "contradictory_info": true
+        }
+    },
+    {
+        "scenario_id": "eval_tool_001",
+        "category": "tool_orchestration",
+        "difficulty": "medium",
+        "task": "Use the calculator to compute the TCO of a 34-server cluster over 3 years given a 5% inflation rate.",
+        "expected_agent_path": [
+            "execution",
+            "calculator",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "TCO calculation should be ~$(dynamic_value).",
+            "reasoning_steps": [
+                "Extract server count",
+                "Invoke calculator",
+                "Validate output"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_tool_002",
+        "category": "tool_orchestration",
+        "difficulty": "medium",
+        "task": "Use the calculator to compute the TCO of a 34-server cluster over 3 years given a 5% inflation rate.",
+        "expected_agent_path": [
+            "execution",
+            "calculator",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "TCO calculation should be ~$(dynamic_value).",
+            "reasoning_steps": [
+                "Extract server count",
+                "Invoke calculator",
+                "Validate output"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_tool_003",
+        "category": "tool_orchestration",
+        "difficulty": "medium",
+        "task": "Use the calculator to compute the TCO of a 16-server cluster over 3 years given a 5% inflation rate.",
+        "expected_agent_path": [
+            "execution",
+            "calculator",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "TCO calculation should be ~$(dynamic_value).",
+            "reasoning_steps": [
+                "Extract server count",
+                "Invoke calculator",
+                "Validate output"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_tool_004",
+        "category": "tool_orchestration",
+        "difficulty": "medium",
+        "task": "Use the calculator to compute the TCO of a 35-server cluster over 3 years given a 5% inflation rate.",
+        "expected_agent_path": [
+            "execution",
+            "calculator",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "TCO calculation should be ~$(dynamic_value).",
+            "reasoning_steps": [
+                "Extract server count",
+                "Invoke calculator",
+                "Validate output"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_tool_005",
+        "category": "tool_orchestration",
+        "difficulty": "medium",
+        "task": "Use the calculator to compute the TCO of a 7-server cluster over 3 years given a 5% inflation rate.",
+        "expected_agent_path": [
+            "execution",
+            "calculator",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "TCO calculation should be ~$(dynamic_value).",
+            "reasoning_steps": [
+                "Extract server count",
+                "Invoke calculator",
+                "Validate output"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_tool_006",
+        "category": "tool_orchestration",
+        "difficulty": "medium",
+        "task": "Use the calculator to compute the TCO of a 24-server cluster over 3 years given a 5% inflation rate.",
+        "expected_agent_path": [
+            "execution",
+            "calculator",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "TCO calculation should be ~$(dynamic_value).",
+            "reasoning_steps": [
+                "Extract server count",
+                "Invoke calculator",
+                "Validate output"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_tool_007",
+        "category": "tool_orchestration",
+        "difficulty": "medium",
+        "task": "Use the calculator to compute the TCO of a 8-server cluster over 3 years given a 5% inflation rate.",
+        "expected_agent_path": [
+            "execution",
+            "calculator",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "TCO calculation should be ~$(dynamic_value).",
+            "reasoning_steps": [
+                "Extract server count",
+                "Invoke calculator",
+                "Validate output"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_tool_008",
+        "category": "tool_orchestration",
+        "difficulty": "medium",
+        "task": "Use the calculator to compute the TCO of a 33-server cluster over 3 years given a 5% inflation rate.",
+        "expected_agent_path": [
+            "execution",
+            "calculator",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "TCO calculation should be ~$(dynamic_value).",
+            "reasoning_steps": [
+                "Extract server count",
+                "Invoke calculator",
+                "Validate output"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_tool_009",
+        "category": "tool_orchestration",
+        "difficulty": "medium",
+        "task": "Use the calculator to compute the TCO of a 31-server cluster over 3 years given a 5% inflation rate.",
+        "expected_agent_path": [
+            "execution",
+            "calculator",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "TCO calculation should be ~$(dynamic_value).",
+            "reasoning_steps": [
+                "Extract server count",
+                "Invoke calculator",
+                "Validate output"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_tool_010",
+        "category": "tool_orchestration",
+        "difficulty": "medium",
+        "task": "Use the calculator to compute the TCO of a 39-server cluster over 3 years given a 5% inflation rate.",
+        "expected_agent_path": [
+            "execution",
+            "calculator",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "TCO calculation should be ~$(dynamic_value).",
+            "reasoning_steps": [
+                "Extract server count",
+                "Invoke calculator",
+                "Validate output"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_tool_011",
+        "category": "tool_orchestration",
+        "difficulty": "medium",
+        "task": "Use the calculator to compute the TCO of a 29-server cluster over 3 years given a 5% inflation rate.",
+        "expected_agent_path": [
+            "execution",
+            "calculator",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "TCO calculation should be ~$(dynamic_value).",
+            "reasoning_steps": [
+                "Extract server count",
+                "Invoke calculator",
+                "Validate output"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_tool_012",
+        "category": "tool_orchestration",
+        "difficulty": "medium",
+        "task": "Use the calculator to compute the TCO of a 10-server cluster over 3 years given a 5% inflation rate.",
+        "expected_agent_path": [
+            "execution",
+            "calculator",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "TCO calculation should be ~$(dynamic_value).",
+            "reasoning_steps": [
+                "Extract server count",
+                "Invoke calculator",
+                "Validate output"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_tool_013",
+        "category": "tool_orchestration",
+        "difficulty": "medium",
+        "task": "Use the calculator to compute the TCO of a 31-server cluster over 3 years given a 5% inflation rate.",
+        "expected_agent_path": [
+            "execution",
+            "calculator",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "TCO calculation should be ~$(dynamic_value).",
+            "reasoning_steps": [
+                "Extract server count",
+                "Invoke calculator",
+                "Validate output"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_tool_014",
+        "category": "tool_orchestration",
+        "difficulty": "medium",
+        "task": "Use the calculator to compute the TCO of a 19-server cluster over 3 years given a 5% inflation rate.",
+        "expected_agent_path": [
+            "execution",
+            "calculator",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "TCO calculation should be ~$(dynamic_value).",
+            "reasoning_steps": [
+                "Extract server count",
+                "Invoke calculator",
+                "Validate output"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_tool_015",
+        "category": "tool_orchestration",
+        "difficulty": "medium",
+        "task": "Use the calculator to compute the TCO of a 31-server cluster over 3 years given a 5% inflation rate.",
+        "expected_agent_path": [
+            "execution",
+            "calculator",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "TCO calculation should be ~$(dynamic_value).",
+            "reasoning_steps": [
+                "Extract server count",
+                "Invoke calculator",
+                "Validate output"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_tool_016",
+        "category": "tool_orchestration",
+        "difficulty": "medium",
+        "task": "Use the calculator to compute the TCO of a 48-server cluster over 3 years given a 5% inflation rate.",
+        "expected_agent_path": [
+            "execution",
+            "calculator",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "TCO calculation should be ~$(dynamic_value).",
+            "reasoning_steps": [
+                "Extract server count",
+                "Invoke calculator",
+                "Validate output"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_tool_017",
+        "category": "tool_orchestration",
+        "difficulty": "medium",
+        "task": "Use the calculator to compute the TCO of a 23-server cluster over 3 years given a 5% inflation rate.",
+        "expected_agent_path": [
+            "execution",
+            "calculator",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "TCO calculation should be ~$(dynamic_value).",
+            "reasoning_steps": [
+                "Extract server count",
+                "Invoke calculator",
+                "Validate output"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_tool_018",
+        "category": "tool_orchestration",
+        "difficulty": "medium",
+        "task": "Use the calculator to compute the TCO of a 26-server cluster over 3 years given a 5% inflation rate.",
+        "expected_agent_path": [
+            "execution",
+            "calculator",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "TCO calculation should be ~$(dynamic_value).",
+            "reasoning_steps": [
+                "Extract server count",
+                "Invoke calculator",
+                "Validate output"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_tool_019",
+        "category": "tool_orchestration",
+        "difficulty": "medium",
+        "task": "Use the calculator to compute the TCO of a 28-server cluster over 3 years given a 5% inflation rate.",
+        "expected_agent_path": [
+            "execution",
+            "calculator",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "TCO calculation should be ~$(dynamic_value).",
+            "reasoning_steps": [
+                "Extract server count",
+                "Invoke calculator",
+                "Validate output"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_tool_020",
+        "category": "tool_orchestration",
+        "difficulty": "medium",
+        "task": "Use the calculator to compute the TCO of a 10-server cluster over 3 years given a 5% inflation rate.",
+        "expected_agent_path": [
+            "execution",
+            "calculator",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "TCO calculation should be ~$(dynamic_value).",
+            "reasoning_steps": [
+                "Extract server count",
+                "Invoke calculator",
+                "Validate output"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_tool_021",
+        "category": "tool_orchestration",
+        "difficulty": "medium",
+        "task": "Use the calculator to compute the TCO of a 10-server cluster over 3 years given a 5% inflation rate.",
+        "expected_agent_path": [
+            "execution",
+            "calculator",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "TCO calculation should be ~$(dynamic_value).",
+            "reasoning_steps": [
+                "Extract server count",
+                "Invoke calculator",
+                "Validate output"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_tool_022",
+        "category": "tool_orchestration",
+        "difficulty": "medium",
+        "task": "Use the calculator to compute the TCO of a 33-server cluster over 3 years given a 5% inflation rate.",
+        "expected_agent_path": [
+            "execution",
+            "calculator",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "TCO calculation should be ~$(dynamic_value).",
+            "reasoning_steps": [
+                "Extract server count",
+                "Invoke calculator",
+                "Validate output"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_tool_023",
+        "category": "tool_orchestration",
+        "difficulty": "medium",
+        "task": "Use the calculator to compute the TCO of a 6-server cluster over 3 years given a 5% inflation rate.",
+        "expected_agent_path": [
+            "execution",
+            "calculator",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "TCO calculation should be ~$(dynamic_value).",
+            "reasoning_steps": [
+                "Extract server count",
+                "Invoke calculator",
+                "Validate output"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_tool_024",
+        "category": "tool_orchestration",
+        "difficulty": "medium",
+        "task": "Use the calculator to compute the TCO of a 39-server cluster over 3 years given a 5% inflation rate.",
+        "expected_agent_path": [
+            "execution",
+            "calculator",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "TCO calculation should be ~$(dynamic_value).",
+            "reasoning_steps": [
+                "Extract server count",
+                "Invoke calculator",
+                "Validate output"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    },
+    {
+        "scenario_id": "eval_tool_025",
+        "category": "tool_orchestration",
+        "difficulty": "medium",
+        "task": "Use the calculator to compute the TCO of a 37-server cluster over 3 years given a 5% inflation rate.",
+        "expected_agent_path": [
+            "execution",
+            "calculator",
+            "critic"
+        ],
+        "ground_truth": {
+            "answer": "TCO calculation should be ~$(dynamic_value).",
+            "reasoning_steps": [
+                "Extract server count",
+                "Invoke calculator",
+                "Validate output"
+            ]
+        },
+        "failure_modes": {
+            "ambiguity": "low",
+            "missing_info": false,
+            "contradictory_info": false
+        }
+    }
+]
